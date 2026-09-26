@@ -46,3 +46,8 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+polkajam-nightly-2026-06-29-macos-aarch64/*
+polkajam-nightly/*
+polkajam-nightly
+polkajam-nightly.tgz

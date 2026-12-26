@@ -1,6 +1,6 @@
 # Making zk-jam-service genuinely useful — design decision
 
-> Status: **decision made** (Aiden, 2026-06-30, "master of the domain"). Grounded
+> Status: **decision made** (the author, 2026-06-30, "master of the domain"). Grounded
 > in a host-ABI + gas feasibility study. Implementation gated on one de-risking
 > spike (see §5). Nothing here is built yet; the current hash-verify service is
 > untouched until this is ready.

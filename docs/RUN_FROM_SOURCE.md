@@ -8,7 +8,7 @@ for every platform is a future nicety — overkill for now; building from source
 the right move.)
 
 Prereqts: Docker + Docker Compose. The two repos are sibling submodules under
-`Aiden/submodules/` (`lasair/` and `zk-jam-service/`), which the relative build
+`submodules/` (`lasair/` and `zk-jam-service/`), which the relative build
 contexts rely on.
 
 ## 1. The full demo — zk-jam-service on a live 6-validator testnet
@@ -17,7 +17,7 @@ The headline experience: six separate Lasair validators gossiping blocks with
 colour-coded logs, the service deployed onto the network, and the web dashboard.
 
 ```sh
-cd Aiden/submodules/zk-jam-service
+cd submodules/zk-jam-service
 docker compose up --build
 ```
 
@@ -46,7 +46,7 @@ Rebuild after code changes: `docker compose up --build` (or
 From the lasair repo, the standalone 6-node testnet:
 
 ```sh
-cd Aiden/submodules/lasair
+cd submodules/lasair
 docker compose -f docker-compose.testnet.yml up --build
 ```
 
@@ -59,7 +59,7 @@ If you only need one node hosting the service (no multi-node visuals), build the
 single `lasair-node` image from source and run it:
 
 ```sh
-cd Aiden/submodules/lasair
+cd submodules/lasair
 docker build -f Dockerfile.node -t lasair-node:local .
 docker run --rm -p 19900:19900 lasair-node:local
 curl localhost:19900/v1/head     # slot free-runs ~7.8M, advances every 6s

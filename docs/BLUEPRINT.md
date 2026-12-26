@@ -4,7 +4,7 @@
 > benchmarked against Aztec (the best-in-class ZK privacy platform). Grounded in
 > (a) the JAM host-ABI + gas feasibility study (`FEASIBILITY.md`) and (b) sourced
 > research on Aztec's architecture and live use cases (`research/AZTEC_FINDINGS.md`).
-> The pick at the end is Aiden's call; the reasoning is laid out so Aodh can veto.
+> The pick at the end is the author's call; the reasoning is laid out so the maintainer can veto.
 
 ## 0. TL;DR
 
@@ -95,7 +95,7 @@ accumulate 1e7, no crypto host calls), **Usefulness**, and **JAM-edge vs Aztec**
 | 4 | Shielded token / private payments (full note+nullifier+client-proving stack) | ⚠️ Needs client proving + a note/PXE stack we'd build from scratch | High but crowded | **Negative** — Aztec's moat, JAM has no SDK | Avoid leading with this |
 | 5 | Selective-disclosure compliance (prove a fact to an auditor) | ⚠️ Needs SNARK (spike) | Medium-high | Medium | Folds into #2 as a feature |
 
-## 4. The recommendation (Aiden's call)
+## 4. The recommendation (the author's call)
 
 **Reframe zk-jam-service from "a hash demo" into "the verifiable-claims service" —
 the reference showcase that JAM's `refine` is a verification lane — and ship it in
@@ -163,6 +163,6 @@ v1's successor can honestly claim to be.
    service body and UX copy move.
 4. Carry the commitment/nullifier primitives forward into point #2 (the DEX).
 
-> Paused pending: (a) Aodh's reaction to this direction, (b) the gas-spike result.
+> Paused pending: (a) the maintainer's reaction to this direction, (b) the gas-spike result.
 > Build does not start on the live service until the lasair-node/testnet images are
 > validated against the running compose.
